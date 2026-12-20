@@ -27,9 +27,8 @@
 Hi, I'm **Bhagyalatha Kadali**, a CSE student passionate about building AI/ML and NLP-powered applications, from predictive systems to LLM-based tools.
 
 I love solving problems using:
-🤖 Machine Learning &nbsp;||&nbsp; 🧠 Deep Learning &nbsp;||&nbsp; 🧩 NLP + LLMs &nbsp;||&nbsp; 📊 Predictive Modeling
-
-**🎯 Open To:** AI/ML internships and research collaborations.
+Machine Learning &nbsp;||&nbsp;  Deep Learning &nbsp;||&nbsp;  NLP + LLMs &nbsp;||&nbsp; RAG 
+🎯 **Open To:** AI/ML Internships, Full-Time Roles, and Research Opportunities.
 
 ---
 
