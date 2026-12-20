@@ -209,8 +209,6 @@ Learning:
   - Advanced NLP and LLM applications
   - Retrieval-Augmented Generation (RAG)
   - RAG Evaluation and Optimization
-  - LangGraph and AI Agent Development
-  - Advanced Generative AI concepts
 
 Building:
   - AI-powered applications
@@ -218,9 +216,8 @@ Building:
   - Practical Machine Learning solutions
 
 Exploring:
-  - Agentic AI
-  - Open-source AI/ML contributions
   - Advanced LLM frameworks
+  - RAG
 
 Open To:
   - AI/ML Internships
