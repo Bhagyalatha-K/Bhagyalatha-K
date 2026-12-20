@@ -34,8 +34,6 @@ My interests include:
 - Natural Language Processing (NLP)
 - Large Language Models (LLMs)
 - Retrieval-Augmented Generation (RAG)
-- AI Agents & Agentic AI
-- Text-to-SQL and AI-powered applications
 
 🎯 **Open To:** AI/ML & GenAI Internships, Full-Time Opportunities, and Research Collaborations.
 
@@ -59,20 +57,7 @@ My interests include:
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white)
 
-`LLMs` `RAG` `Prompt Engineering` `Context-Based Q&A` `Text-to-SQL`
-
-**Frameworks & Technologies**
-
-![FastAPI](https://skillicons.dev/icons?i=fastapi)
-![React](https://skillicons.dev/icons?i=react)
-![Node.js](https://skillicons.dev/icons?i=nodejs)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-**Databases**
-
-![MySQL](https://skillicons.dev/icons?i=mysql)
-![SQLite](https://skillicons.dev/icons?i=sqlite)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+`LLMs` `RAG` 
 
 **Developer Tools**
 
@@ -92,7 +77,6 @@ My interests include:
 | NLP | Project-based | Research paper summarization and contextual Q&A |
 | Generative AI | Learning + Projects | LLM-powered applications and Text-to-SQL |
 | RAG | Learning + Exploration | Retrieval pipelines and advanced RAG concepts |
-| AI Agents | Exploring | LangChain, LangGraph and agentic workflows |
 
 ---
 
@@ -201,7 +185,7 @@ Developed an LLM-powered Business Intelligence system that converts natural lang
 - 🎓 Artificial Intelligence: Search Methods for Problem Solving
 - 🎓 Foundations of Deep Learning: Concepts and Applications
 - 🎓 Introduction to Large Language Models
-- 🎓 Cloud Computing
+
 
 ---
 
