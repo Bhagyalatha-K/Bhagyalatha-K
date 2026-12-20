@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E0854,50:5B0EAD,100:8A2BE2&height=200&section=header&text=Bhagyalatha%20Kadali&fontSize=42&fontColor=E6D9FF&animation=fadeIn&fontAlignY=38&desc=CSE%20Student%20%7C%20AI%2FML%20%26%20GenAI%20Enthusiast&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=B79CED&center=true&vCenter=true&width=650&lines=%F0%9F%8E%93+B.Tech+CSE+%40+RGUKT+Srikakulam;%F0%9F%A4%96+Building+AI-powered+applications;%F0%9F%A7%A0+Exploring+ML+%E2%80%A2+NLP+%E2%80%A2+LLMs+%E2%80%A2+RAG;%F0%9F%9A%80+Exploring+Agentic+AI+%26+GenAI;%F0%9F%8C%B1+Always+Learning+%26+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=B79CED&center=true&vCenter=true&width=650&lines=%F0%9F%8E%93+B.Tech+CSE+%40+RGUKT+Srikakulam;%F0%9F%A4%96+Building+AI-powered+applications;%F0%9F%A7%A0+Exploring+ML+%E2%80%A2+NLP+%E2%80%A2+LLMs+%E2%80%A2+RAG;%F0%9F%9A%80+%F0%9F%8C%B1+Always+Learning+%26+Building" alt="Typing SVG" />
 </a>
 
 ![Location](https://img.shields.io/badge/Location-Amalapuram,%20Andhra%20Pradesh-5B0EAD?style=flat-square&logo=googlemaps&logoColor=white)
